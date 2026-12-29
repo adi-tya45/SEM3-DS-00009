@@ -31,6 +31,23 @@ This repository contains academic materials, coursework, assignments, projects, 
 
 ---
 
+### 🧪 Practical Assessments
+
+1. **MT-1 Practical (Set B)**
+   - Set B practical work
+   - Folder: `mt1practical/setbpractical/`
+
+---
+
+2. **MT-2 Practical**
+   - Express server serving Home, About, and Contact pages
+   - MongoDB-backed student API with create, read, update, and delete routes
+   - Folders: `mt2_practical/`
+   - Start the page server with `npm start` from `mt2_practical/` (port 3000)
+   - Start the student API with `node mongo.js` from `mt2_practical/` (port 5000; requires a local MongoDB server)
+
+---
+
 ### 🔬 Experiments
 
 1. **Experiment 1: Custom EventEmitter**
