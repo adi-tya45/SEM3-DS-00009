@@ -1,8 +1,18 @@
+
+# Semester 3 - Academic Record
+
+**Student  :** Aditya Tilak Sharma <br>
+**Roll No. :** 2500321540009
+
+---
+
 # CampusOS
 
 **CampusOS** is a role-based college campus management platform for super administrators, faculty, and students. It centralizes campus work, events, live status updates, issues, opportunities, quizzes, alerts, and student profiles.
 
 **Live deployment:** [https://campus-os-six-virid.vercel.app/login](https://campus-os-six-virid.vercel.app/login)
+  
+**Original Repository:** [https://github.com/adi-tya45/CampusOS.git](https://github.com/adi-tya45/CampusOS.git)
 
 **Project folder:** `project_campusos/`
 
@@ -20,12 +30,6 @@
 
 ---
 
-# Semester 3 - Academic Record
-
-**Student  :** Aditya Tilak Sharma <br>
-**Roll No. :** 2500321540009
-
----
 
 ### 📚 Overview
 
