@@ -1,3 +1,25 @@
+# CampusOS
+
+**CampusOS** is a role-based college campus management platform for super administrators, faculty, and students. It centralizes campus work, events, live status updates, issues, opportunities, quizzes, alerts, and student profiles.
+
+**Live deployment:** [https://campus-os-six-virid.vercel.app/login](https://campus-os-six-virid.vercel.app/login)
+
+**Project folder:** `project_campusos/`
+
+**Tech stack:** React, Vite, Tailwind CSS, Express, MongoDB, Mongoose, JWT
+
+### Main features
+
+- Role-based dashboards for super admins, faculty, and students
+- Campus work and quiz management
+- Event creation and student registrations
+- Live campus status and alerts
+- Campus issue reporting
+- Opportunity discovery
+- Student profiles and campus passport
+
+---
+
 # Semester 3 - Academic Record
 
 **Student  :** Aditya Tilak Sharma <br>
