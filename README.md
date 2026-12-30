@@ -37,7 +37,7 @@ This repository contains academic materials, coursework, assignments, projects, 
 
 1. **Calculator**
    - Basic calculator implementation
-   - Folder: `DAY2/calculator.html`
+   - Folder: `classwork/DAY2/calculator.html`
 
 ---
 
@@ -50,6 +50,21 @@ This repository contains academic materials, coursework, assignments, projects, 
 3. **Student Activity Monitoring System**
    - Student activity monitoring server application
    - Folder: `Assignments/assignment2/`
+
+---
+
+### 💻 Classwork
+
+- **DAY 1:** `classwork/DAY1/`
+- **DAY 2:** `classwork/DAY2/`
+- **DAY 3:** `classwork/DAY3/`
+- **DAY 4:** `classwork/DAY4/`
+- **DAY 5:** `classwork/DAY5/`
+- **DAY 6:** `classwork/DAY6/`
+- **DAY 7:** `classwork/DAY7/`
+- **DAY 8:** `classwork/DAY8/`
+- **DAY 9 (Express):** `classwork/DAY9_express/`
+- **GraphQL:** `classwork/graphql/`
 
 ---
 
